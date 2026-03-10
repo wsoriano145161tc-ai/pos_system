@@ -29,23 +29,29 @@ if(isset($_POST['register'])){
 <html>
 <head>
 <title>Register</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h2>Register</h2>
+
 
 <form method="POST">
-<label>Username</label><br>
-<input type="text" name="username" required><br><br>
+    <div>
+    
+    <div class="logo">
+    <h1>Register</h1>
+</div>
+<label>Username</label>
+<input type="text" name="username" required>
 
-<label>Password</label><br>
-<input type="password" name="password" required><br><br>
+<label>Password</label>
+<input type="password" name="password" required>
 
-<button type="submit" name="register">Register</button>
+<button class="btn-login" type="submit" name="register">Register</button>
 </form>
 
 <br>
-<a href="login.php">Back to Login</a>
+<a class="register" href="login.php">Back to Login</a>
 
 </body>
 </html>

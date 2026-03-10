@@ -11,6 +11,7 @@ if(!isset($_SESSION['username'])){
 <html>
 <head>
 <title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 

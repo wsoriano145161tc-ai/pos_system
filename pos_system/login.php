@@ -34,24 +34,48 @@ if(isset($_POST['login'])){
 <title>Login</title>
 <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="login-body">
 
-<h2>Login</h2>
+<div>
 
-<?php if(isset($error)) echo "<p style='color:red;'>$error</p>"; ?>
+<?php if(isset($error)) echo "<p style='
+    background-color: #fff0f0;
+    border: 1px solid #e8a0a0;
+    border-left: 5px solid #cc3333;
+    border-radius: 6px;
+    padding: 14px 18px;
+    color: red;
+    font-size: 0.95rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-align: left;'>
+    $error</p>"; 
+    ?>
 
 <form method="POST">
-<label>Username</label><br>
-<input type="text" name="username" required><br><br>
 
-<label>Password</label><br>
-<input type="password" name="password" required><br><br>
+<div>
+    
+    <div class="logo">
+        <h1>HAPPY CART</h1>
+    </div>
 
-<button type="submit" name="login">Login</button>
+<label>Username</label>
+<input type="text" name="username" placeholder="Enter your username">
+
+<label>Password</label>
+<input type="password" name="password" placeholder="Enter your password">
+
+<button class="btn-login" type="submit" name="login">Login</button>
 </form>
 
-<br>
-<a href="register.php">Create Account</a>
+</div>
+
+<br> 
+<a class="register" href="register.php">Create Account</a>
+
+</div>
 
 </body>
 </html>
